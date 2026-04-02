@@ -1,0 +1,16 @@
+[INFO][Thu Apr 02 2026 06:14:52 GMT+0530 (India Standard Time)] => PathName = / , statusCode = 200 , 
+    queryParameters = {} 
+[ERROR][Thu Apr 02 2026 06:15:03 GMT+0530 (India Standard Time)] => PathName = /races , statusCode = 404 , 
+    queryParameters = {} 
+[INFO][Thu Apr 02 2026 06:15:14 GMT+0530 (India Standard Time)] => PathName = /drivers , statusCode = 200 , 
+    queryParameters = {} 
+[INFO][Thu Apr 02 2026 06:15:25 GMT+0530 (India Standard Time)] => PathName = /teams , statusCode = 200 , 
+    queryParameters = {} 
+[ERROR][Thu Apr 02 2026 06:15:41 GMT+0530 (India Standard Time)] => PathName = /driver-info , statusCode = 404 , 
+    queryParameters = {"driver":"Lewis"} 
+[ERROR][Thu Apr 02 2026 06:15:41 GMT+0530 (India Standard Time)] => PathName = /driver-info , statusCode = 404 , 
+    queryParameters = {"driver":"Lewis"} 
+[INFO][Thu Apr 02 2026 06:15:54 GMT+0530 (India Standard Time)] => PathName = /driver-info , statusCode = 200 , 
+    queryParameters = {"driver":"Leclerc"} 
+[INFO][Thu Apr 02 2026 06:16:04 GMT+0530 (India Standard Time)] => PathName = /driver-info , statusCode = 200 , 
+    queryParameters = {"driver":"Verstappen"} 
